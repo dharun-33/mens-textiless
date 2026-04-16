@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mens Style | Premium Men's Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">MENS <span>STYLE</span></a>
+            <div class="menu-icon" id="menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="subtitle">Elevate Your Wardrobe</span>
+            <h1>Discover Your <br>True Style</h1>
+            <p>Premium shirts, pants, and stylish wear for the modern man.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Shop Now</a>
+                <a href="#contact" class="btn btn-secondary">Visit Store</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Special Offers Section -->
+    <section id="offers" class="offers section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Special Deals</h2>
+                <div class="line"></div>
+                <p>Don't miss out on our exclusive in-store offers</p>
+            </div>
+
+            <div class="offers-grid">
+                <div class="offer-card highlight-offer">
+                    <div class="offer-icon"><i class="fas fa-tags"></i></div>
+                    <h3>Start From</h3>
+                    <div class="price-range">
+                        <span class="price">₹299</span>
+                        <span class="price">₹399</span>
+                        <span class="price">₹499</span>
+                    </div>
+                    <p>Premium Quality Shirts</p>
+                    <a href="#contact" class="btn btn-outline">Claim Offer</a>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-icon"><i class="fas fa-tshirt"></i></div>
+                    <h3>Mega Deal</h3>
+                    <div class="combo-price">
+                        <span class="qty">3</span>
+                        <span class="text">Shirts for</span>
+                        <span class="total">₹999</span>
+                    </div>
+                    <p>Mix and match your favorite styles</p>
+                    <a href="#contact" class="btn btn-outline">Claim Offer</a>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-icon"><i class="fas fa-running"></i></div>
+                    <h3>Combo Offer</h3>
+                    <div class="combo-price">
+                        <span class="qty">3</span>
+                        <span class="text">Pants for</span>
+                        <span class="total">₹999</span>
+                    </div>
+                    <p>Comfortable and stylish bottom wear</p>
+                    <a href="#contact" class="btn btn-outline">Claim Offer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Collection</h2>
+                <div class="line"></div>
+                <p>Explore our curated selection of men's clothing</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="shirts">Shirts</button>
+                <button class="filter-btn" data-filter="pants">Pants</button>
+            </div>
+
+            <div class="products-grid" id="products-container">
+                <!-- Products will be dynamically loaded from the backend API -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Mens Style</h2>
+                    <div class="line align-left"></div>
+                    <p>Welcome to <strong>Mens Style</strong>, your ultimate destination for men's fashion in
+                        Mayiladuthurai. We believe that style is a way to say who you are without having to speak.</p>
+                    <p>We pride ourselves on offering a wide range of premium quality shirts, trousers, jeans, and
+                        casual wear that cater to the modern man's needs. Whether you're looking for everyday casuals or
+                        sharp formal wear, we've got you covered with unbeatable prices and combo offers.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> Premium Quality Fabrics</li>
+                        <li><i class="fas fa-check-circle"></i> Trending Fashion Collections</li>
+                        <li><i class="fas fa-check-circle"></i> Unbeatable Combo Offers</li>
+                        <li><i class="fas fa-check-circle"></i> Excellent Customer Service</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Mens Style Store">
+                    <div class="experience-badge">
+                        <span>100%</span>
+                        Quality
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section bg-dark text-white">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visit Our Store</h2>
+                <div class="line bg-white"></div>
+                <p>Drop by and upgrade your wardrobe today</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h3>Our Location</h3>
+                            <p>Kauvery Palakarai, Lagadam,<br>
+                                Mayiladuthurai - 609001,<br>
+                                Tamil Nadu, India.</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h3>Store Hours</h3>
+                            <p>Monday - Sunday<br>
+                                9:00 AM - 9:30 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h3>Contact Info</h3>
+                            <p>Phone: +91 9080566351<br>
+                                Call us for styling advice and more.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <!-- Placeholder for Map, using an aesthetic map image or an iframe -->
+                    <div class="map-overlay">
+                        <h3>Mens Style</h3>
+                        <p>Mayiladuthurai, Tamil Nadu</p>
+                        <a href="https://maps.google.com/?q=Kauvery+Palakarai+Mayiladuthurai" target="_blank"
+                            class="btn btn-primary map-btn">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <div class="logo">MENS <span>STYLE</span></div>
+                <p>&copy; © 2026 AVCCE Students. This project was completed by students of AVCCE. All rights reserved
+                </p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
